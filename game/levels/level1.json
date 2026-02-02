@@ -1,0 +1,8 @@
+{
+  "name": "level_1",
+  "boat": { "x": 100, "y": 350 },
+  "camera": {},
+  "water": { "height_ratio": 0.33 },
+  "next_level": "level_2",
+  "cutscene_on_complete": "level1_end"
+}
